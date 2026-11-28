@@ -20,3 +20,8 @@ pip install -r requirements.txt ipykernel
 Then open the notebooks in `notebooks/` and run all cells:
 - `01_data_description.ipynb`: description of the data (Milestone 1)
 - `02_evaluation.ipynb`: evaluation plan (Milestone 2)
+- `03_linear_models.ipynb`: model report for logistic regression (Milestone 3)
+
+## Reports
+- `evaluation_plan.pdf`: Milestone 2, updated, with a list of changes at the start
+- `report.pdf`: Milestone 3, model report for a linear model (Fields 1 to 6)
