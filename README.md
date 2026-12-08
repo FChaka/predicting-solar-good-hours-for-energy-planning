@@ -21,7 +21,8 @@ Then open the notebooks in `notebooks/` and run all cells:
 - `01_data_description.ipynb`: description of the data (Milestone 1)
 - `02_evaluation.ipynb`: evaluation plan (Milestone 2)
 - `03_linear_models.ipynb`: model report for logistic regression (Milestone 3)
+- `04_neural_network.ipynb`: model report for a neural network (Milestone 4)
 
 ## Reports
-- `evaluation_plan.pdf`: Milestone 2, updated, with a list of changes at the start
-- `report.pdf`: Milestone 3, model report for a linear model (Fields 1 to 6)
+- `report.pdf`: Milestone 4, model report for a neural network (Fields 1 to 6)
+- `model_report_m3.pdf`: Milestone 3, model report for a linear model (Fields 1 to 6)
